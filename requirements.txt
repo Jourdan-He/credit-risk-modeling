@@ -8,3 +8,4 @@ statsmodels
 ucimlrepo
 jupyter
 ipykernel
+shap

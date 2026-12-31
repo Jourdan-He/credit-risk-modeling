@@ -1,0 +1,34 @@
+{
+    "features": [
+        "LATEST_DELINQUENCY",
+        "NUM_DELINQUENT_MONTHS",
+        "NUM_SEVERE_DELINQUENT_MONTHS",
+        "MAX_DELINQUENCY_6M",
+        "NUM_ZERO_PAYMENT_MONTHS",
+        "AVG_PAYMENT_6M",
+        "LIMIT_BAL",
+        "AVG_UTILIZATION_6M",
+        "BALANCE_CHANGE_RATIO_6M",
+        "MAX_UTILIZATION_6M",
+        "LATEST_UTILIZATION",
+        "PAYMENT_TO_LIMIT_RATIO"
+    ],
+    "random_state": 42,
+    "random_forest": {
+        "n_estimators": 250,
+        "min_samples_split": 20,
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "max_depth": 8
+    },
+    "xgboost": {
+        "subsample": 0.85,
+        "reg_lambda": 10,
+        "n_estimators": 350,
+        "min_child_weight": 10,
+        "max_depth": 5,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.85
+    },
+    "preferred_challenger": "XGBoost"
+}
