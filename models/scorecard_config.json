@@ -1,0 +1,27 @@
+{
+    "model_type": "WOE Logistic Regression",
+    "selected_model": "Model C",
+    "features": [
+        "LATEST_DELINQUENCY",
+        "NUM_ZERO_PAYMENT_MONTHS",
+        "AVG_PAYMENT_6M",
+        "LIMIT_BAL",
+        "AVG_UTILIZATION_6M",
+        "NUM_SEVERE_DELINQUENT_MONTHS"
+    ],
+    "coefficients": {
+        "const": -1.2514767232249748,
+        "LATEST_DELINQUENCY": -0.5922251638462946,
+        "NUM_ZERO_PAYMENT_MONTHS": -0.2602663562228274,
+        "AVG_PAYMENT_6M": -0.48238022213768195,
+        "LIMIT_BAL": -0.13631074142660143,
+        "AVG_UTILIZATION_6M": -0.3950601406427321,
+        "NUM_SEVERE_DELINQUENT_MONTHS": -0.4644339613938616
+    },
+    "base_score": 600,
+    "base_odds": 20,
+    "pdo": 50,
+    "factor": 72.13475204444818,
+    "offset": 383.9035952556319,
+    "base_points": 474.17855837486394
+}
