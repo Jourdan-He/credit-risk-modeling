@@ -227,3 +227,15 @@ data/processed/
 models/*.pkl
 models/*.joblib
 .DS_Store
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+
+data/raw/
+data/processed/
+
+models/*.joblib
+models/*.pkl
