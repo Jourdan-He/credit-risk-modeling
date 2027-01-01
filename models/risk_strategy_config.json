@@ -1,0 +1,31 @@
+{
+    "model": "XGBoost",
+    "risk_tiers": [
+        "Low",
+        "Moderate",
+        "High",
+        "Very High"
+    ],
+    "risk_cutoffs": [
+        0.1542334,
+        0.30980499199999995,
+        0.6847883714999999
+    ],
+    "baseline_lgd_assumption": 0.6,
+    "ead_proxy": "max(BILL_AMT1, 0)",
+    "risk_tier_reference": "validation",
+    "stress_scenarios": {
+        "Baseline": {
+            "pd_multiplier": 1.0,
+            "lgd": 0.6
+        },
+        "Moderate Stress": {
+            "pd_multiplier": 1.25,
+            "lgd": 0.7
+        },
+        "Severe Stress": {
+            "pd_multiplier": 1.5,
+            "lgd": 0.8
+        }
+    }
+}

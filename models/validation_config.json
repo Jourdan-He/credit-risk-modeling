@@ -1,0 +1,11 @@
+{
+    "scorecard_model": "Logistic Regression",
+    "preferred_challenger": "XGBoost",
+    "xgboost_calibration": "None",
+    "risk_thresholds": {
+        "Logistic Regression": 0.2879136715467015,
+        "Random Forest": 0.32090693782611385,
+        "XGBoost": 0.30980499199999995
+    },
+    "target_monitoring_fraction": 0.2
+}
